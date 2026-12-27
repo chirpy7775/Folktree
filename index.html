@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Enforced by the browser: this page can neither load anything from another site nor send anything there. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src data:; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Folktree</title>
+<meta name="description" content="Family tree viewer for GEDCOM files. Everyone on one chart, notes always open, nothing leaves your browser.">
+<meta property="og:title" content="Folktree">
+<meta property="og:description" content="Family tree viewer for GEDCOM files. Everyone on one chart, notes always open, nothing leaves your browser.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+<script src="gedcom.js" defer></script>
+<script src="layout.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="empty">
+
+<header class="bar">
+  <h1 class="title" id="title">Folktree</h1>
+  <nav class="tabs" id="tabs" aria-label="View">
+    <button type="button" data-view="tree" aria-pressed="true">Chart</button>
+    <button type="button" data-view="texts" aria-pressed="false">Notes</button>
+    <button type="button" data-view="list" aria-pressed="false">People</button>
+  </nav>
+  <div class="find" id="find">
+    <input id="q" type="search" placeholder="Name, place or a word from a note" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits">
+    <ul id="hits" class="hits" role="listbox" hidden></ul>
+  </div>
+  <div class="tools">
+    <button type="button" class="btn" id="open">Open<span> file</span></button>
+    <button type="button" class="btn quiet" id="forget" title="Also removes the copy kept in this browser">Close<span> file</span></button>
+    <button type="button" class="btn quiet" id="theme">Dark theme</button>
+  </div>
+</header>
+
+<main class="main" id="main">
+  <section class="tree" data-pane="tree" aria-label="Family chart">
+    <div class="stage" id="stage"><div class="world" id="world"></div></div>
+    <div class="foot">
+      <div class="legend" id="legend" aria-label="Surnames"></div>
+      <div class="zoom ways" id="ways" role="group" aria-label="Layout">
+        <button type="button" data-dir="h" title="Generations from left to right">Across</button>
+        <button type="button" data-dir="v" title="Generations from top to bottom, everyone side by side">Down</button>
+        <button type="button" data-dir="c" title="Generations from top to bottom, partners and siblings stacked">Stacked</button>
+      </div>
+      <div class="zoom">
+        <button type="button" id="fit">Whole family</button>
+        <button type="button" id="out" aria-label="Zoom out">−</button>
+        <button type="button" id="in" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+  </section>
+  <section class="texts" id="texts" data-pane="texts" hidden></section>
+  <section class="list" id="list" data-pane="list" hidden></section>
+  <aside class="panel" id="panel" aria-label="Person" hidden></aside>
+</main>
+
+<div class="hello" id="hello">
+  <div class="hello-in">
+    <h2>The whole family on one chart</h2>
+    <p>Open a family tree file (<b>.ged</b>) or drop it here. Any genealogy program or site can export one.</p>
+    <div class="go">
+      <button type="button" class="btn main-btn" id="open2">Open file</button>
+      <a class="btn" id="example" href="?tree=example.ged">See an example</a>
+    </div>
+    <p class="msg" id="msg" role="alert" hidden></p>
+    <p class="small">The file is read right here in your browser and is not sent anywhere. A copy stays in this browser so you don’t have to open it every time. “Close file” removes it.</p>
+  </div>
+</div>
+
+<div class="busy" id="busy" role="status" hidden>Arranging the family…</div>
+<input type="file" id="file" accept=".ged,.gedcom" hidden>
+<noscript>Folktree needs JavaScript.</noscript>
+</body>
+</html>

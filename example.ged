@@ -1,0 +1,1123 @@
+0 HEAD
+1 SOUR FOLKTREE_EXAMPLE
+2 NAME Example for Folktree
+1 SUBM @U1@
+1 FILE Darwin–Wedgwood family
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG English
+0 @U1@ SUBM
+1 NAME Folktree
+0 @I1@ INDI
+1 NAME Erasmus /Darwin/
+2 GIVN Erasmus
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1731
+1 DEAT
+2 DATE 1802
+1 OCCU Physician, botanist and poet
+1 EVEN
+2 TYPE Physician to the King
+2 NOTE George III invited him to become his physician. He declined.
+2 SOUR @S1@
+1 EVEN
+2 TYPE Lunar Society
+2 NOTE A founding member of the Lunar Society of Birmingham, where industrialists and natural philosophers met to talk.
+2 SOUR @S1@
+1 FAMS @F1@
+1 FAMS @F2@
+1 SOUR @S1@
+0 @I2@ INDI
+1 NAME Mary /Howard/
+2 GIVN Mary
+2 SURN Howard
+1 SEX F
+1 BIRT
+2 DATE 1740
+1 DEAT
+2 DATE 1770
+1 FAMS @F1@
+1 SOUR @S1@
+0 @I3@ INDI
+1 NAME Elizabeth /Collier/
+2 GIVN Elizabeth
+2 SURN Collier
+1 SEX F
+1 BIRT
+2 DATE 1747
+1 DEAT
+2 DATE 1832
+1 FAMS @F2@
+1 SOUR @S1@
+0 @I4@ INDI
+1 NAME Josiah /Wedgwood/
+2 GIVN Josiah
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1730
+2 PLAC Burslem, Staffordshire
+1 DEAT
+2 DATE 1795
+1 OCCU Potter, founder of Josiah Wedgwood & Sons
+1 EVEN
+2 TYPE The Portland Vase
+2 NOTE Worked for three years on a copy of the Roman vase and was satisfied with one only in 1789.
+2 SOUR @S1@
+1 EVEN
+2 TYPE Am I Not a Man and a Brother?
+2 NOTE His pottery made the medallion with these words, and it became an emblem of the campaign against the slave trade.
+2 SOUR @S1@
+1 EVEN
+2 TYPE Help from a friend
+2 NOTE When his partner Thomas Bentley died in 1780, he turned to Erasmus Darwin for help in running the business.
+2 SOUR @S1@
+1 NOTE Smallpox damaged his knee, and later the leg had to be amputated.
+1 FAMS @F3@
+1 SOUR @S1@
+0 @I5@ INDI
+1 NAME Sarah /Wedgwood/
+2 GIVN Sarah
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1734
+1 DEAT
+2 DATE 1815
+1 FAMS @F3@
+1 SOUR @S1@
+0 @I6@ INDI
+1 NAME Samuel John /Galton/
+2 GIVN Samuel John
+2 SURN Galton
+1 SEX M
+1 BIRT
+2 DATE 1753
+1 DEAT
+2 DATE 1832
+1 OCCU Arms manufacturer in Birmingham
+1 FAMS @F4@
+1 SOUR @S1@
+0 @I7@ INDI
+1 NAME Lucy /Barclay/
+2 GIVN Lucy
+2 SURN Barclay
+1 SEX F
+1 BIRT
+2 DATE 1757
+1 DEAT
+2 DATE 1817
+1 FAMS @F4@
+1 SOUR @S1@
+0 @I10@ INDI
+1 NAME Charles /Darwin/
+2 GIVN Charles
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1758
+1 DEAT
+2 DATE 1778
+1 FAMC @F1@
+1 SOUR @S1@
+0 @I11@ INDI
+1 NAME Erasmus /Darwin/
+2 GIVN Erasmus
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1759
+1 DEAT
+2 DATE 1799
+1 FAMC @F1@
+1 SOUR @S1@
+0 @I12@ INDI
+1 NAME Robert Waring /Darwin/
+2 GIVN Robert Waring
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1766
+1 DEAT
+2 DATE 1848
+1 OCCU Physician in Shrewsbury
+1 EVEN
+2 TYPE No to the Beagle
+2 NOTE In 1831 he was against the voyage, but agreed to think again if Charles could find a sensible man who would recommend it.
+2 SOUR @S2@
+1 FAMS @F5@
+1 FAMC @F1@
+1 SOUR @S1@
+0 @I13@ INDI
+1 NAME Edward /Darwin/
+2 GIVN Edward
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1782
+1 DEAT
+2 DATE 1829
+1 FAMC @F2@
+1 SOUR @S1@
+0 @I14@ INDI
+1 NAME Frances Anne Violetta /Darwin/
+2 GIVN Frances Anne Violetta
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1783
+1 DEAT
+2 DATE 1874
+1 FAMS @F7@
+1 FAMC @F2@
+1 SOUR @S1@
+0 @I15@ INDI
+1 NAME Francis Sacheverel /Darwin/
+2 GIVN Francis Sacheverel
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1786
+1 DEAT
+2 DATE 1859
+1 OCCU Physician and traveller
+1 FAMC @F2@
+1 SOUR @S1@
+0 @I16@ INDI
+1 NAME John /Darwin/
+2 GIVN John
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1787
+1 DEAT
+2 DATE 1818
+1 OCCU Clergyman
+1 FAMC @F2@
+1 SOUR @S1@
+0 @I17@ INDI
+1 NAME Harriot /Darwin/
+2 GIVN Harriot
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1790
+1 DEAT
+2 DATE 1825
+1 FAMC @F2@
+1 SOUR @S1@
+0 @I20@ INDI
+1 NAME Susannah /Wedgwood/
+2 GIVN Susannah
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1765
+1 DEAT
+2 DATE 1817
+1 FAMS @F5@
+1 FAMC @F3@
+1 SOUR @S1@
+0 @I21@ INDI
+1 NAME Josiah /Wedgwood/
+2 GIVN Josiah
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1769
+1 DEAT
+2 DATE 1843
+1 OCCU Member of Parliament for Stoke-on-Trent
+1 EVEN
+2 TYPE A letter from Maer
+2 NOTE On 31 August 1831 he answered every one of Robert’s objections to the Beagle voyage. Robert changed his mind and let Charles go.
+2 SOUR @S4@
+1 FAMS @F6@
+1 FAMC @F3@
+1 SOUR @S1@
+0 @I22@ INDI
+1 NAME Thomas /Wedgwood/
+2 GIVN Thomas
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1771
+1 DEAT
+2 DATE 1805
+1 NOTE A pioneer of photography, and a friend and patron of the poet Samuel Taylor Coleridge.
+1 FAMC @F3@
+1 SOUR @S1@
+0 @I23@ INDI
+1 NAME Elizabeth /Allen/
+2 GIVN Elizabeth
+2 SURN Allen
+2 NICK Bessy
+1 SEX F
+1 BIRT
+2 DATE 1764
+1 DEAT
+2 DATE 1846
+1 FAMS @F6@
+1 SOUR @S1@
+0 @I24@ INDI
+1 NAME Samuel Tertius /Galton/
+2 GIVN Samuel Tertius
+2 SURN Galton
+1 SEX M
+1 BIRT
+2 DATE 1783
+1 DEAT
+2 DATE 1844
+1 FAMS @F7@
+1 FAMC @F4@
+1 SOUR @S1@
+0 @I30@ INDI
+1 NAME Marianne /Darwin/
+2 GIVN Marianne
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1798
+1 DEAT
+2 DATE 18 JUL 1858
+1 FAMS @F9@
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I31@ INDI
+1 NAME Caroline Sarah /Darwin/
+2 GIVN Caroline Sarah
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1800
+1 DEAT
+2 DATE 1888
+1 FAMS @F14@
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I32@ INDI
+1 NAME Susan Elizabeth /Darwin/
+2 GIVN Susan Elizabeth
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1803
+1 DEAT
+2 DATE 1866
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I33@ INDI
+1 NAME Erasmus Alvey /Darwin/
+2 GIVN Erasmus Alvey
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1804
+1 DEAT
+2 DATE 1881
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I34@ INDI
+1 NAME Charles Robert /Darwin/
+2 GIVN Charles Robert
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1809
+2 PLAC Shrewsbury, Shropshire, England
+1 DEAT
+2 DATE 19 APR 1882
+2 PLAC Down House, Downe, Kent, England
+1 OCCU Naturalist
+1 EVEN
+2 TYPE Marry or not
+2 NOTE In July 1838 he listed the arguments in two columns, “Marry” and “Not Marry”. One point in favour of a wife: “better than a dog anyhow”. Six months later he married Emma.
+2 SOUR @S4@
+1 EVEN
+2 TYPE Can worms hear?
+2 NOTE To find out whether earthworms can hear, he had them listen to a whistle, to shouting, to Francis on the bassoon and to Emma on the piano. They took no notice. But when their pots were placed on the p
+3 CONC iano itself, they felt the notes and hid in their burrows.
+2 SOUR @S3@
+1 FAMS @F16@
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I35@ INDI
+1 NAME Emily Catherine /Darwin/
+2 GIVN Emily Catherine
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1810
+1 DEAT
+2 DATE 1866
+1 FAMS @F11@
+1 FAMC @F5@
+1 SOUR @S1@
+0 @I40@ INDI
+1 NAME Sarah Elizabeth /Wedgwood/
+2 GIVN Sarah Elizabeth
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1793
+1 DEAT
+2 DATE 1880
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I41@ INDI
+1 NAME Josiah /Wedgwood/
+2 GIVN Josiah
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1795
+1 DEAT
+2 DATE 1880
+1 FAMS @F14@
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I42@ INDI
+1 NAME Charlotte /Wedgwood/
+2 GIVN Charlotte
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1797
+1 DEAT
+2 DATE 1862
+1 FAMS @F10@
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I43@ INDI
+1 NAME Henry Allen /Wedgwood/
+2 GIVN Henry Allen
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1799
+1 DEAT
+2 DATE 1885
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I44@ INDI
+1 NAME Francis /Wedgwood/
+2 GIVN Francis
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1800
+1 DEAT
+2 DATE 1888
+1 FAMS @F12@
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I45@ INDI
+1 NAME Hensleigh /Wedgwood/
+2 GIVN Hensleigh
+2 SURN Wedgwood
+1 SEX M
+1 BIRT
+2 DATE 1803
+1 DEAT
+2 DATE 1891
+1 OCCU Barrister, author of A Dictionary of English Etymology
+1 FAMS @F13@
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I46@ INDI
+1 NAME Frances /Wedgwood/
+2 GIVN Frances
+2 SURN Wedgwood
+2 NICK Fanny
+1 SEX F
+1 BIRT
+2 DATE 1806
+1 DEAT
+2 DATE 1832
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I47@ INDI
+1 NAME Emma /Wedgwood/
+2 GIVN Emma
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1808
+1 DEAT
+2 DATE 1896
+1 FAMS @F16@
+1 FAMC @F6@
+1 SOUR @S1@
+0 @I50@ INDI
+1 NAME Erasmus /Galton/
+2 GIVN Erasmus
+2 SURN Galton
+1 SEX M
+1 BIRT
+2 DATE 1815
+1 DEAT
+2 DATE 1909
+1 FAMC @F7@
+1 SOUR @S1@
+0 @I51@ INDI
+1 NAME Francis /Galton/
+2 GIVN Francis
+2 SURN Galton
+1 SEX M
+1 BIRT
+2 DATE 1822
+1 DEAT
+2 DATE 1911
+1 OCCU Inventor and polymath
+1 FAMS @F8@
+1 FAMC @F7@
+1 SOUR @S1@
+0 @I52@ INDI
+1 NAME Louisa Jane /Butler/
+2 GIVN Louisa Jane
+2 SURN Butler
+1 SEX F
+1 BIRT
+2 DATE 1822
+1 DEAT
+2 DATE 1897
+1 FAMS @F8@
+1 SOUR @S1@
+0 @I53@ INDI
+1 NAME Henry /Parker/
+2 GIVN Henry
+2 SURN Parker
+1 SEX M
+1 BIRT
+2 DATE 1788
+1 DEAT
+2 DATE 1858
+1 FAMS @F9@
+1 SOUR @S1@
+0 @I54@ INDI
+1 NAME Charles /Langton/
+2 GIVN Charles
+2 SURN Langton
+1 SEX M
+1 DEAT Y
+1 NOTE Married two cousins: first Charlotte Wedgwood and, after her death, Emily Catherine Darwin.
+1 FAMS @F10@
+1 FAMS @F11@
+1 SOUR @S1@
+0 @I55@ INDI
+1 NAME Frances /Mosley/
+2 GIVN Frances
+2 SURN Mosley
+1 SEX F
+1 DEAT Y
+1 FAMS @F12@
+1 SOUR @S1@
+0 @I56@ INDI
+1 NAME Frances /Mackintosh/
+2 GIVN Frances
+2 SURN Mackintosh
+2 NICK Fanny
+1 SEX F
+1 BIRT
+2 DATE 1800
+1 DEAT
+2 DATE 1889
+1 FAMS @F13@
+1 SOUR @S1@
+0 @I57@ INDI
+1 NAME Frances Julia /Wedgwood/
+2 GIVN Frances Julia
+2 SURN Wedgwood
+1 SEX F
+1 BIRT
+2 DATE 1833
+1 DEAT
+2 DATE 1913
+1 FAMC @F13@
+1 SOUR @S1@
+0 @I58@ INDI
+1 NAME Margaret Susan /Wedgwood/
+2 GIVN Margaret Susan
+2 SURN Wedgwood
+1 SEX F
+1 DEAT Y
+1 FAMS @F15@
+1 FAMC @F14@
+1 SOUR @S1@
+0 @I59@ INDI
+1 NAME Arthur /Vaughan Williams/
+2 GIVN Arthur
+2 SURN Vaughan Williams
+1 SEX M
+1 DEAT Y
+1 OCCU Clergyman
+1 FAMS @F15@
+1 SOUR @S1@
+0 @I60@ INDI
+1 NAME William Erasmus /Darwin/
+2 GIVN William Erasmus
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1839
+1 DEAT
+2 DATE 1914
+1 OCCU Banker in Southampton
+1 FAMS @F17@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I61@ INDI
+1 NAME Anne Elizabeth /Darwin/
+2 GIVN Anne Elizabeth
+2 SURN Darwin
+2 NICK Annie
+1 SEX F
+1 BIRT
+2 DATE 1841
+1 DEAT
+2 DATE 1851
+2 PLAC Great Malvern, Worcestershire, England
+1 NOTE Fell ill in 1851 and was taken to Malvern for treatment, where she died aged ten.
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I62@ INDI
+1 NAME Mary Eleanor /Darwin/
+2 GIVN Mary Eleanor
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1842
+1 DEAT
+2 DATE 1842
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I63@ INDI
+1 NAME Henrietta Emma /Darwin/
+2 GIVN Henrietta Emma
+2 SURN Darwin
+2 NICK Etty
+1 SEX F
+1 BIRT
+2 DATE 1843
+1 DEAT
+2 DATE 1927
+1 NOTE Helped her father with his work and edited her mother’s private papers, published in 1904.
+1 FAMS @F18@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I64@ INDI
+1 NAME George Howard /Darwin/
+2 GIVN George Howard
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1845
+1 DEAT
+2 DATE 1912
+1 OCCU Astronomer and mathematician
+1 FAMS @F19@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I65@ INDI
+1 NAME Elizabeth /Darwin/
+2 GIVN Elizabeth
+2 SURN Darwin
+2 NICK Bessy
+1 SEX F
+1 BIRT
+2 DATE 1847
+1 DEAT
+2 DATE 1926
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I66@ INDI
+1 NAME Francis /Darwin/
+2 GIVN Francis
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1848
+1 DEAT
+2 DATE 1925
+1 OCCU Botanist
+1 FAMS @F20@
+1 FAMS @F21@
+1 FAMS @F22@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I67@ INDI
+1 NAME Leonard /Darwin/
+2 GIVN Leonard
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1850
+1 DEAT
+2 DATE 1943
+1 OCCU Army officer and Member of Parliament
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I68@ INDI
+1 NAME Horace /Darwin/
+2 GIVN Horace
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1851
+1 DEAT
+2 DATE 1928
+1 OCCU Engineer
+1 FAMS @F23@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I69@ INDI
+1 NAME Charles Waring /Darwin/
+2 GIVN Charles Waring
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1856
+1 DEAT
+2 DATE 1858
+2 CAUS scarlet fever
+1 EVEN
+2 TYPE 1 July 1858
+2 NOTE That day the theory of natural selection was presented for the first time, at the Linnean Society in London. Charles was not there: his youngest son had just died.
+2 SOUR @S1@
+1 FAMC @F16@
+1 SOUR @S1@
+0 @I70@ INDI
+1 NAME Sara /Sedgwick/
+2 GIVN Sara
+2 SURN Sedgwick
+1 SEX F
+1 BIRT
+2 DATE 1839
+1 DEAT
+2 DATE 1902
+1 FAMS @F17@
+1 SOUR @S1@
+0 @I71@ INDI
+1 NAME Richard /Litchfield/
+2 GIVN Richard
+2 SURN Litchfield
+1 SEX M
+1 DEAT Y
+1 FAMS @F18@
+1 SOUR @S1@
+0 @I72@ INDI
+1 NAME Maud /du Puy/
+2 GIVN Maud
+2 SURN du Puy
+1 SEX F
+1 BIRT
+2 PLAC Philadelphia, Pennsylvania, USA
+1 DEAT Y
+1 FAMS @F19@
+1 SOUR @S1@
+0 @I73@ INDI
+1 NAME Amy /Ruck/
+2 GIVN Amy
+2 SURN Ruck
+1 SEX F
+1 DEAT
+2 DATE 1876
+1 FAMS @F20@
+1 SOUR @S1@
+0 @I74@ INDI
+1 NAME Ellen /Crofts/
+2 GIVN Ellen
+2 SURN Crofts
+1 SEX F
+1 DEAT Y
+1 FAMS @F21@
+1 SOUR @S1@
+0 @I75@ INDI
+1 NAME Florence Henrietta /Fisher/
+2 GIVN Florence Henrietta
+2 SURN Fisher
+1 SEX F
+1 DEAT Y
+1 FAMS @F22@
+1 SOUR @S1@
+0 @I76@ INDI
+1 NAME Ida /Farrer/
+2 GIVN Ida
+2 SURN Farrer
+1 SEX F
+1 BIRT
+2 DATE 1854
+1 DEAT
+2 DATE 1946
+1 FAMS @F23@
+1 SOUR @S1@
+0 @I80@ INDI
+1 NAME Gwendolen Mary /Darwin/
+2 GIVN Gwendolen Mary
+2 SURN Darwin
+2 NICK Gwen
+1 SEX F
+1 BIRT
+2 DATE 26 AUG 1885
+1 DEAT
+2 DATE 1957
+1 OCCU Artist
+1 NOTE Wrote and illustrated Period Piece, a memoir of her childhood among the Darwins.
+1 FAMS @F24@
+1 FAMC @F19@
+1 SOUR @S1@
+0 @I81@ INDI
+1 NAME Charles Galton /Darwin/
+2 GIVN Charles Galton
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1887
+1 DEAT
+2 DATE 1962
+1 OCCU Physicist
+1 FAMC @F19@
+1 SOUR @S1@
+0 @I82@ INDI
+1 NAME Margaret Elizabeth /Darwin/
+2 GIVN Margaret Elizabeth
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1890
+1 DEAT
+2 DATE 1974
+1 FAMS @F25@
+1 FAMC @F19@
+1 SOUR @S1@
+0 @I83@ INDI
+1 NAME William Robert /Darwin/
+2 GIVN William Robert
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1894
+1 DEAT Y
+1 FAMC @F19@
+1 SOUR @S1@
+0 @I84@ INDI
+1 NAME Bernard /Darwin/
+2 GIVN Bernard
+2 SURN Darwin
+1 SEX M
+1 BIRT
+2 DATE 1876
+1 DEAT
+2 DATE 1961
+1 OCCU Golf writer
+1 FAMS @F26@
+1 FAMC @F20@
+1 SOUR @S1@
+0 @I85@ INDI
+1 NAME Frances Crofts /Darwin/
+2 GIVN Frances Crofts
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1886
+1 DEAT
+2 DATE 1960
+1 OCCU Poet
+1 NOTE Known in the family as FCC. Her husband Francis was FMC.
+1 FAMS @F27@
+1 FAMC @F21@
+1 SOUR @S1@
+0 @I86@ INDI
+1 NAME Nora /Darwin/
+2 GIVN Nora
+2 SURN Darwin
+1 SEX F
+1 BIRT
+2 DATE 1885
+1 DEAT
+2 DATE 1989
+1 NOTE Edited The Autobiography of Charles Darwin.
+1 FAMS @F28@
+1 FAMC @F23@
+1 SOUR @S1@
+0 @I87@ INDI
+1 NAME Ruth /Darwin/
+2 GIVN Ruth
+2 SURN Darwin
+1 SEX F
+1 DEAT Y
+1 FAMC @F23@
+1 SOUR @S1@
+0 @I88@ INDI
+1 NAME Erasmus /Darwin/
+2 GIVN Erasmus
+2 SURN Darwin
+1 SEX M
+1 DEAT Y
+1 FAMC @F23@
+1 SOUR @S1@
+0 @I89@ INDI
+1 NAME Jacques /Raverat/
+2 GIVN Jacques
+2 SURN Raverat
+1 SEX M
+1 DEAT Y
+1 OCCU Artist
+1 FAMS @F24@
+1 SOUR @S1@
+0 @I90@ INDI
+1 NAME Geoffrey /Keynes/
+2 GIVN Geoffrey
+2 SURN Keynes
+1 SEX M
+1 DEAT Y
+1 OCCU Bibliophile
+1 FAMS @F25@
+1 SOUR @S1@
+0 @I91@ INDI
+1 NAME Elinor /Monsell/
+2 GIVN Elinor
+2 SURN Monsell
+1 SEX F
+1 DEAT
+2 DATE 1954
+1 FAMS @F26@
+1 SOUR @S1@
+0 @I92@ INDI
+1 NAME Francis /Cornford/
+2 GIVN Francis
+2 SURN Cornford
+1 SEX M
+1 DEAT Y
+1 FAMS @F27@
+1 SOUR @S1@
+0 @I93@ INDI
+1 NAME Alan /Barlow/
+2 GIVN Alan
+2 SURN Barlow
+1 SEX M
+1 DEAT Y
+1 FAMS @F28@
+1 SOUR @S1@
+0 @I94@ INDI
+1 NAME Ralph /Vaughan Williams/
+2 GIVN Ralph
+2 SURN Vaughan Williams
+1 SEX M
+1 BIRT
+2 DATE 1872
+1 DEAT
+2 DATE 1958
+1 OCCU Composer
+1 EVEN
+2 TYPE Great Uncle Charles
+2 NOTE As a boy he asked his mother about The Origin of Species. The Bible says that God made the world in six days, she told him, and Great Uncle Charles thinks it took longer, but it is equally wonderful e
+3 CONC ither way.
+2 SOUR @S5@
+1 FAMS @F29@
+1 FAMS @F30@
+1 FAMC @F15@
+1 SOUR @S1@
+0 @I95@ INDI
+1 NAME Adeline /Fisher/
+2 GIVN Adeline
+2 SURN Fisher
+1 SEX F
+1 DEAT Y
+1 FAMS @F29@
+1 SOUR @S1@
+0 @I96@ INDI
+1 NAME Ursula /Wood/
+2 GIVN Ursula
+2 SURN Wood
+1 SEX F
+1 DEAT
+2 DATE 2007
+1 OCCU Poet and biographer
+1 FAMS @F30@
+1 SOUR @S1@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I10@
+1 CHIL @I11@
+1 CHIL @I12@
+1 MARR
+2 DATE 1757
+0 @F2@ FAM
+1 HUSB @I1@
+1 WIFE @I3@
+1 CHIL @I13@
+1 CHIL @I14@
+1 CHIL @I15@
+1 CHIL @I16@
+1 CHIL @I17@
+0 @F3@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I20@
+1 CHIL @I21@
+1 CHIL @I22@
+0 @F4@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I24@
+0 @F5@ FAM
+1 HUSB @I12@
+1 WIFE @I20@
+1 CHIL @I30@
+1 CHIL @I31@
+1 CHIL @I32@
+1 CHIL @I33@
+1 CHIL @I34@
+1 CHIL @I35@
+0 @F6@ FAM
+1 HUSB @I21@
+1 WIFE @I23@
+1 CHIL @I40@
+1 CHIL @I41@
+1 CHIL @I42@
+1 CHIL @I43@
+1 CHIL @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
+0 @F7@ FAM
+1 HUSB @I24@
+1 WIFE @I14@
+1 CHIL @I50@
+1 CHIL @I51@
+0 @F8@ FAM
+1 HUSB @I51@
+1 WIFE @I52@
+1 MARR
+2 DATE 1853
+0 @F9@ FAM
+1 HUSB @I53@
+1 WIFE @I30@
+1 MARR
+2 DATE 1824
+0 @F10@ FAM
+1 HUSB @I54@
+1 WIFE @I42@
+0 @F11@ FAM
+1 HUSB @I54@
+1 WIFE @I35@
+0 @F12@ FAM
+1 HUSB @I44@
+1 WIFE @I55@
+1 MARR
+2 DATE 26 APR 1832
+2 PLAC Rolleston on Dove, Staffordshire
+0 @F13@ FAM
+1 HUSB @I45@
+1 WIFE @I56@
+1 CHIL @I57@
+0 @F14@ FAM
+1 HUSB @I41@
+1 WIFE @I31@
+1 CHIL @I58@
+1 NOTE Two Darwins married two Wedgwoods: Caroline’s brother Charles married Josiah’s sister Emma.
+0 @F15@ FAM
+1 HUSB @I59@
+1 WIFE @I58@
+1 CHIL @I94@
+0 @F16@ FAM
+1 HUSB @I34@
+1 WIFE @I47@
+1 CHIL @I60@
+1 CHIL @I61@
+1 CHIL @I62@
+1 CHIL @I63@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I68@
+1 CHIL @I69@
+1 MARR
+2 DATE 29 JAN 1839
+1 NOTE First cousins: his mother and her father were sister and brother.
+0 @F17@ FAM
+1 HUSB @I60@
+1 WIFE @I70@
+0 @F18@ FAM
+1 HUSB @I71@
+1 WIFE @I63@
+1 MARR
+2 DATE 1871
+0 @F19@ FAM
+1 HUSB @I64@
+1 WIFE @I72@
+1 CHIL @I80@
+1 CHIL @I81@
+1 CHIL @I82@
+1 CHIL @I83@
+0 @F20@ FAM
+1 HUSB @I66@
+1 WIFE @I73@
+1 CHIL @I84@
+1 MARR
+2 DATE 1874
+0 @F21@ FAM
+1 HUSB @I66@
+1 WIFE @I74@
+1 CHIL @I85@
+1 MARR
+2 DATE SEP 1883
+0 @F22@ FAM
+1 HUSB @I66@
+1 WIFE @I75@
+1 MARR
+2 DATE 1913
+0 @F23@ FAM
+1 HUSB @I68@
+1 WIFE @I76@
+1 CHIL @I88@
+1 CHIL @I87@
+1 CHIL @I86@
+0 @F24@ FAM
+1 HUSB @I89@
+1 WIFE @I80@
+1 MARR
+2 DATE 1911
+0 @F25@ FAM
+1 HUSB @I90@
+1 WIFE @I82@
+0 @F26@ FAM
+1 HUSB @I84@
+1 WIFE @I91@
+1 MARR
+2 DATE 1906
+0 @F27@ FAM
+1 HUSB @I92@
+1 WIFE @I85@
+0 @F28@ FAM
+1 HUSB @I93@
+1 WIFE @I86@
+0 @F29@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
+0 @F30@ FAM
+1 HUSB @I94@
+1 WIFE @I96@
+0 @S1@ SOUR
+1 TITL Darwin–Wedgwood family
+1 AUTH Wikipedia, with the articles on its members
+0 @S2@ SOUR
+1 TITL The Autobiography of Charles Darwin
+1 AUTH Charles Darwin
+0 @S3@ SOUR
+1 TITL The Formation of Vegetable Mould through the Action of Worms, 1881
+1 AUTH Charles Darwin
+0 @S4@ SOUR
+1 TITL Darwin Correspondence Project
+1 AUTH University of Cambridge
+0 @S5@ SOUR
+1 TITL R.V.W.: A Biography of Ralph Vaughan Williams, 1964
+1 AUTH Ursula Vaughan Williams
+0 TRLR
